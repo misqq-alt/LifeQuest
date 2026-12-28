@@ -1,0 +1,16 @@
+<manifest xmlns:android="http://schemas.android.com/apk/res/android" android:versionCode="23" android:versionName="2.2.1">
+<uses-permission android:name="android.permission.INTERNET"/>
+<uses-permission android:name="android.permission.ACCESS_NETWORK_STATE"/>
+<uses-permission android:name="android.permission.VIBRATE"/>
+<application android:enableOnBackInvokedCallback="false" android:allowBackup="false" android:label="Путь героя" android:icon="@drawable/icon" android:theme="@android:style/Theme.Material.NoActionBar">
+<receiver android:name=".PlanWidget" android:exported="false" android:label="Путь героя · План">
+<intent-filter>
+    <action android:name="android.appwidget.action.APPWIDGET_UPDATE"/>
+    <action android:name="android.intent.action.TIME_SET"/>
+    <action android:name="android.intent.action.TIMEZONE_CHANGED"/>
+</intent-filter>
+<meta-data android:name="android.appwidget.provider" android:resource="@xml/plan_widget"/>
+</receiver>
+<activity android:launchMode="singleTop" android:name=".MainActivity" android:exported="true" android:windowSoftInputMode="adjustResize">
+<intent-filter><action android:name="android.intent.action.MAIN"/><category android:name="android.intent.category.LAUNCHER"/></intent-filter>
+</activity></application></manifest>

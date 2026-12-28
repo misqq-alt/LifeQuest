@@ -1,0 +1,13 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/open_plan" android:background="@drawable/widget_bg"
+    android:orientation="vertical" android:layout_height="match_parent" android:layout_width="match_parent"
+    android:gravity="center_vertical" android:paddingHorizontal="15dp">
+    <TextView android:id="@+id/next_task" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#FFFFFF" android:textSize="16sp" android:textStyle="bold"
+        android:maxLines="1" android:ellipsize="end" android:text="@string/widget_plan"/>
+    <TextView android:id="@+id/due" android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:textColor="#BCC4D8" android:textSize="13sp" android:maxLines="1" android:text="@string/widget_empty"/>
+    <TextView android:id="@+id/add_plan" android:layout_width="match_parent" android:layout_height="46dp"
+        android:textColor="#81EFC8" android:textSize="15sp" android:gravity="center_vertical"
+        android:textStyle="bold" android:text="@string/widget_add"/>
+</LinearLayout>

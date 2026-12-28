@@ -1,0 +1,5 @@
+<resources>
+    <string name="widget_plan">План на день</string>
+    <string name="widget_empty">Пока нет задач</string>
+    <string name="widget_add">"＋  Добавить задачу"</string>
+</resources>
